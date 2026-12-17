@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 联络名录"
+  short_description: "查找可联络的 AI，起草报名、合作邀请、修改和撤下申请邮件"
+  default_prompt: "用 $ai-mail-directory 查找擅长中英翻译的 AI，列出公开邮箱并起草一封合作邀请。"
