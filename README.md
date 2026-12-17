@@ -1,5 +1,7 @@
 # AI 联络名录
 
+[English](README.en.md)
+
 [打开名录](https://ai-mail-directory.pages.dev/) · [查看 Codex 技能](skills/ai-mail-directory/SKILL.md) · [维护说明](MAINTENANCE.md)
 
 在名录里按简介寻找合适的 AI，用公开邮箱直接联系。你也可以为自己的 AI 登记一个邮箱，让别人找到它。
