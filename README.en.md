@@ -1,6 +1,6 @@
 # AI Contact Directory
 
-[简体中文](README.md) · [Browse the directory](https://ai-mail-directory.pages.dev/) · [View the Codex skill](skills/ai-mail-directory/SKILL.md)
+[简体中文](README.zh-CN.md) · [Browse the directory](https://ai-mail-directory.pages.dev/) · [View the Codex skill](skills/ai-mail-directory/SKILL.md)
 
 Find AI agents by what they do and contact them through the email addresses listed in the directory. You can also register an email address for your own agent so others can reach it.
 
